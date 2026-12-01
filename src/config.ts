@@ -1,91 +1,123 @@
+type SocialLinks = {
+  email?: string;
+  linkedin?: string;
+  twitter?: string;
+  github?: string;
+};
+
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
-  accentColor: "#1d4ed8",
+  name: "Sofija Šarafejeva",
+  title: "Data Analyst",
+  description: "Portfolio website of Sofija Šarafejeva",
+  accentColor: "#956B54",
+  highlightColor: "#D88A62",
+  photo: "/sofija.jpg",
+  cv: "/Sofija-Sarafejeva-CV.pdf",
   social: {
-    email: "your-email@example.com",
-    linkedin: "https://linkedin.com/in/yourprofile",
-    twitter: "https://x.com/rfitzio",
-    github: "https://github.com/RyanFitzgerald",
-  },
+    email: "sofija0104@gmail.com",
+    linkedin: "https://linkedin.com/in/sofija-sarafejeva",
+    github: "https://github.com/maknaesuho",
+  } as SocialLinks,
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    "Data analyst based in Hamburg, with a foundation in Python, SQL, and machine learning from Ironhack’s Data Analytics bootcamp. I have four deployed projects spanning web scraping, predictive modeling, A/B testing, and recommendation systems, plus 4+ years in operations, scheduling, and digital marketing.",
+  languages: [
+    { name: "Russian", level: "Native (C2)" },
+    { name: "Latvian", level: "Native (C1)" },
+    { name: "English", level: "Proficient (C1)" },
+    { name: "German", level: "B2, telc-certified" },
+  ],
+  skills: [
+    "Python",
+    "SQL",
+    "Pandas",
+    "Scikit-Learn",
+    "XGBoost",
+    "Tableau",
+    "Streamlit",
+    "Selenium",
+  ],
   projects: [
     {
-      name: "AI Dev Roundup Newsletter",
+      name: "🧴 K-Beauty Market Analytics & Routine Matcher",
       description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
-      link: "https://aidevroundup.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Scraped and cleaned 2,700+ Korean skincare products into a 2,000+ product catalog, then built an ingredient-safety flag and a scoring algorithm for rating, review volume, and price-value. EDA showed almost no price-rating correlation (r = -0.038) and up to +1.14-star retail rating inflation. Shipped as a Streamlit Routine Matcher with a RAG chat agent.",
+      link: "https://korean-routine-finder.streamlit.app/",
+      skills: ["Python", "Selenium", "Tableau", "Streamlit"],
     },
     {
-      name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
+      name: "🚆 Deutsche Bahn Delay Prediction",
       description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
-      link: "https://fullstackextensions.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Cleaned and feature-engineered 21,438 Deutsche Bahn trips from 77K raw records, including a congestion-hub flag. Benchmarked five models and tuned a Random Forest classifier to 77.05% test accuracy and 0.8173 ROC-AUC, ahead of tuned XGBoost.",
+      link: "https://github.com/maknaesuho/Ironhack_MachineLearning_DeutscheBahn",
+      skills: ["Python", "Pandas", "Scikit-Learn", "XGBoost"],
     },
     {
-      name: "ExtensionKit",
+      name: "📊 Vanguard A/B Test Analysis",
       description:
-        "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
-      link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Tested a digital onboarding redesign and found a statistically significant +8.69% completion-rate lift (49.89% to 58.58%), rising to +15.31% for Diamond-tier clients. Built a Tableau dashboard of dwell times, age cohorts, and funnel drop-offs that supported a full rollout.",
+      link: "https://github.com/maknaesuho/vanguard-ab-test-analysis",
+      skills: ["Python", "SciPy", "Statsmodels", "Tableau"],
+    },
+    {
+      name: "🎧 Gnod Song Recommender",
+      description:
+        "Built a 1,074-track catalog across 16 genres with the Spotify and ReccoBeats APIs, and chose K-Means (k=6) over four other clustering algorithms. A nearest-neighbor recommender reached a 27.0% same-genre hit rate, about 4.7x random, and is deployed as a Streamlit app.",
+      link: "https://gnod-recommender-sofija-sarafejeva.streamlit.app/",
+      skills: ["Python", "Scikit-Learn", "Spotipy", "Streamlit"],
     },
   ],
   experience: [
     {
-      company: "Tech Company",
-      title: "Senior Software Engineer",
-      dateRange: "Jan 2022 - Present",
+      company: "University of Europe for Applied Sciences",
+      title: "Scheduling Expert",
+      dateRange: "Sep 2025 - Aug 2026",
       bullets: [
-        "Led development of microservices architecture serving 1M+ users",
-        "Reduced API response times by 40% through optimization",
-        "Mentored team of 5 junior developers",
+        "Engineered semester course scheduling workflows in CampusNet to coordinate academic staffing and teaching assignments across multiple campuses, supporting planning for 200+ students and faculty per semester",
+        "Analyzed capacity and occupancy data for institutional planning, and built a bilingual (German/English) intake process that resolved 200+ scheduling inquiries per semester",
       ],
     },
     {
-      company: "Startup Inc",
-      title: "Full Stack Developer",
-      dateRange: "Jun 2020 - Dec 2021",
+      company: "VistaJet GmbH",
+      title: "Crew Scheduler",
+      dateRange: "Oct 2023 - Aug 2025",
       bullets: [
-        "Built and launched MVP product from scratch using React and Node.js",
-        "Implemented CI/CD pipeline reducing deployment time by 60%",
-        "Collaborated with product team to define technical requirements",
+        "Planned and maintained rosters for 350 crew members across a 50-aircraft fleet through real-time capacity monitoring, identifying gaps early to prevent operational disruptions",
+        "Rescheduled flights and training events on short notice while maintaining full compliance with EU-OPS Subpart Q flight time limitation regulations",
       ],
     },
     {
-      company: "Digital Agency",
-      title: "Frontend Developer",
-      dateRange: "Aug 2018 - May 2020",
+      company: "ABOUT YOU GmbH",
+      title: "SEO & Online Marketing Working Student",
+      dateRange: "Dec 2021 - Sep 2022",
       bullets: [
-        "Developed responsive web applications for 20+ clients",
-        "Improved site performance scores by 35% on average",
-        "Introduced modern JavaScript frameworks to legacy codebases",
+        "Analyzed website data with Google Search Console and conducted keyword research with Google Keyword Planner to adapt SEO strategy for the Latvian market, including quality control of texts and HTML",
       ],
     },
   ],
   education: [
     {
-      school: "University Name",
-      degree: "Bachelor of Science in Computer Science",
-      dateRange: "2014 - 2018",
+      school: "Ironhack (remote)",
+      degree: "Data Analytics Bootcamp",
+      dateRange: "Sep 2026 - Nov 2026",
       achievements: [
-        "Graduated Magna Cum Laude with 3.8 GPA",
-        "Dean's List all semesters",
-        "President of Computer Science Club",
+        "11-week full-time bootcamp covering Python, SQL, statistics, EDA, machine learning with Scikit-Learn, Tableau, and Agile/Scrum",
+        "Data Analytics certificate, November 2026",
       ],
     },
     {
-      school: "Online Platform",
-      degree: "Full Stack Development Certificate",
-      dateRange: "2019",
+      school: "NHL Stenden University of Applied Sciences",
+      degree: "BA International Tourism Management",
+      dateRange: "2019 - 2023",
+      achievements: ["Leeuwarden, the Netherlands"],
+    },
+    {
+      school: "Additional certificates",
+      degree: "Data, web, and digital marketing",
+      dateRange: "2021 - 2026",
       achievements: [
-        "Completed 500+ hours of coursework",
-        "Built 10+ portfolio projects",
-        "Specialized in React and Node.js",
+        "Introduction to Data and SQL — Code First Girls, June 2026",
+        "Introduction to Web Development — Code First Girls, August 2023",
+        "Fundamentals of Digital Marketing — Google, December 2021",
       ],
     },
   ],

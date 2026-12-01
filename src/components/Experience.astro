@@ -9,12 +9,12 @@ const hasExperience = siteConfig.experience && siteConfig.experience.length > 0;
       <div>
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
           <div class="lg:col-span-4">
-            <h2 class="text-3xl sm:text-4xl md:text-5xl xl:text-7xl font-bold text-gray-900">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl xl:text-6xl 2xl:text-7xl font-bold leading-tight text-gray-900">
               Experience
             </h2>
             <div
               class="w-[75px] h-[5px] mt-2 rounded-full"
-              style={`background-color: ${siteConfig.accentColor}`}
+              style={`background-color: ${siteConfig.highlightColor}`}
             />
           </div>
 
@@ -25,7 +25,7 @@ const hasExperience = siteConfig.experience && siteConfig.experience.length > 0;
                   {/* Timeline dot at top of card */}
                   <div
                     class="absolute left-1/2 -top-2 w-4 h-4 bg-white border-2 rounded-full -translate-x-1/2 z-20 transition-all duration-300"
-                    style={`border-color: ${siteConfig.accentColor}; background-color: ${siteConfig.accentColor}`}
+                    style={`border-color: ${siteConfig.highlightColor}; background-color: ${siteConfig.highlightColor}`}
                   />
 
                   {/* Connecting line below card */}

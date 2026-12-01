@@ -1,5 +1,22 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --color-gray-50: #fff8f4;
+  --color-gray-100: #efad8b;
+  --color-gray-200: #dbae99;
+  --color-gray-300: #d88a62;
+  --color-gray-400: #d88a62;
+  --color-gray-500: #956b54;
+  --color-gray-600: #6e4b3a;
+  --color-gray-700: #5c3e32;
+  --color-gray-800: #4e342b;
+  --color-gray-900: #3e2820;
+  --color-gray-950: #2a1b16;
+}
+
 body {
-  font-family: 'IBM Plex Mono', monospace;
+  font-family: "Poppins", sans-serif;
+  background-color: #f5d2b8;
+  color: #3e2820;
 }
