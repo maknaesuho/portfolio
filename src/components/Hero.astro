@@ -1,5 +1,7 @@
 ---
 import { siteConfig } from "../config";
+
+const cvFileName = siteConfig.cv?.split("/").pop();
 ---
 
 <div
@@ -153,7 +155,7 @@ import { siteConfig } from "../config";
           siteConfig.cv && (
             <a
               href={siteConfig.cv}
-              download
+              download={cvFileName}
               class="mt-6 sm:mt-8 inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm sm:text-base font-medium text-[#FFF8F4] shadow-sm transition duration-300 hover:brightness-90 animate-fade-in animation-delay-400"
               style={`background-color: ${siteConfig.accentColor}`}
             >
